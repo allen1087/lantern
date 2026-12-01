@@ -1,0 +1,44 @@
+{
+  "name": "lantern",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "LANTERN — A Digital Philosophical Reflection and Thesis Repository for the Philosophy Department of MSU-IIT",
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c yellow,cyan \"npm:dev:api\" \"npm:dev:web\"",
+    "dev:api": "node --env-file-if-exists=.env server/index.mjs",
+    "dev:web": "vite",
+    "seed": "node --env-file-if-exists=.env server/seed.mjs",
+    "test:server": "node --test server/test/*.test.mjs",
+    "start": "node --env-file-if-exists=.env server/index.mjs",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "dependencies": {
+    "argon2": "^0.45.2",
+    "concurrently": "^10.0.7",
+    "dexie": "^4.0.8",
+    "dexie-react-hooks": "^1.1.7",
+    "express": "^4.22.3",
+    "jspdf": "^2.5.2",
+    "lucide-react": "^0.441.0",
+    "nodemailer": "^10.6.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.26.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.5.5",
+    "@types/react": "^18.3.5",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.12",
+    "typescript": "^5.6.2",
+    "vite": "^5.4.6",
+    "vite-plugin-pwa": "^0.20.5"
+  }
+}

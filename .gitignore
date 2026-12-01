@@ -1,0 +1,15 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.*
+!.env.example
+server/*.db
+server/*.db-*
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+dev-dist
+*.tsbuildinfo
+/freebuff-sites-build/
