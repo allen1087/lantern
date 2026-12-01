@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 260" width="64" height="84">
+  <defs>
+    <radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="100" cy="168" r="96">
+      <stop offset="0%" stop-color="#FFE7A8" stop-opacity="0.85" />
+      <stop offset="55%" stop-color="#E08A1E" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#E08A1E" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E3C55F" />
+      <stop offset="100%" stop-color="#9C7C18" />
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF6DF" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#F0B25A" stop-opacity="0.7" />
+    </linearGradient>
+  </defs>
+  <rect width="200" height="260" rx="34" fill="#0B1B3A" />
+  <circle cx="100" cy="168" r="82" fill="url(#glow)" />
+  <path d="M100 30c-17 0-31 14-31 31h8c0-13 10-23 23-23s23 10 23 23h8c0-17-14-31-31-31z" fill="url(#gold)" />
+  <rect x="60" y="64" width="80" height="15" rx="6" fill="url(#gold)" />
+  <path d="M73 96h54l-7 126a10 10 0 0 1-10 9H90a10 10 0 0 1-10-9z" fill="url(#glass)" stroke="url(#gold)" stroke-width="4" />
+  <path d="M100 96v126" stroke="#C9A227" stroke-width="2.5" opacity="0.55" />
+  <path d="M100 140c8 14 14 23 14 32a14 14 0 0 1-28 0c0-9 6-18 14-32z" fill="#FFF6DF" />
+  <path d="M100 154c4 8 7 13 7 19a7 7 0 0 1-14 0c0-6 3-11 7-19z" fill="#FFFFFF" />
+  <rect x="66" y="226" width="68" height="13" rx="5" fill="url(#gold)" />
+  <rect x="77" y="239" width="46" height="8" rx="4" fill="#9C7C18" />
+</svg>
